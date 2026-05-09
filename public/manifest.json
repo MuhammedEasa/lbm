@@ -1,0 +1,13 @@
+{
+  "name": "LBM CBSE School for Girls",
+  "short_name": "LBM School",
+  "description": "Latheefa Beevi Memorial CBSE School for Girls — Ayathil, Kollam",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0d2b1e",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
